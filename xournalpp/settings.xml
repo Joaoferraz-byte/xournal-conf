@@ -51,7 +51,7 @@
   <!--The icon theme, allowed values are "iconsColor", "iconsLucide"-->
   <property name="iconTheme" value="iconsLucide"/>
   <!--Dark/light mode, allowed values are "useSystem", "forceLight", "forceDark"-->
-  <property name="themeVariant" value="useSystem"/>
+  <property name="themeVariant" value="forceDark"/>
   <property name="highlightPosition" value="false"/>
   <property name="cursorHighlightColor" value="2164260608"/>
   <property name="cursorHighlightBorderColor" value="2147483903"/>
@@ -88,12 +88,12 @@
   <property name="pressureGuessing" value="false"/>
   <property name="recolor.enabled" value="false"/>
   <property name="recolor.sidebar" value="false"/>
-  <property name="recolor.dark" value="4281349190"/>
-  <property name="recolor.light" value="4291219701"/>
-  <property name="selectionBorderColor" value="4286227191"/>
-  <property name="backgroundColor" value="4279900966"/>
-  <property name="selectionMarkerColor" value="4285702095"/>
-  <property name="activeSelectionColor" value="4284653802"/>
+  <property name="recolor.dark" value="4293582822"/>
+  <property name="recolor.light" value="4279702039"/>
+  <property name="selectionBorderColor" value="4293637613"/>
+  <property name="backgroundColor" value="4279307537"/>
+  <property name="selectionMarkerColor" value="4292329429"/>
+  <property name="activeSelectionColor" value="4294359214"/>
   <property name="touchZoomStartThreshold" value="0"/>
   <property name="pageRerenderThreshold" value="5"/>
   <!--The count of rendered PDF pages which will be cached.-->
@@ -102,7 +102,7 @@
   <property name="preloadPagesAfter" value="5"/>
   <property name="eagerPageCleanup" value="true"/>
   <!--Config for new pages-->
-  <property name="pageTemplate" value="xoj/template&#10;copyLastPageSize=false&#10;copyLastPageSettings=true&#10;size=595.275591x841.889764&#10;backgroundType=graph&#10;backgroundTypeConfig=f1=#ffffff,af1=#ffffff&#10;backgroundColor=#000000&#10;"/>
+  <property name="pageTemplate" value="xoj/template&#10;copyLastPageSize=false&#10;copyLastPageSettings=true&#10;size=595.275591x841.889764&#10;backgroundType=graph&#10;backgroundTypeConfig=f1=#4d444c,af1=#2e282d&#10;backgroundColor=#171217&#10;"/>
   <property name="sizeUnit" value=""/>
   <property name="audioFolder" value=""/>
   <property name="audioInputDevice" value="-1"/>
@@ -206,7 +206,7 @@
     </data>
   </data>
   <data name="lastUsedPageBgColor">
-    <attribute name="color00" type="hex" value="ff000000"/>
+    <attribute name="color00" type="hex" value="ff171217"/>
     <attribute name="color01" type="hex" value="ffffffff"/>
     <attribute name="color02" type="hex" value="ffffffff"/>
     <attribute name="color03" type="hex" value="ffffffff"/>
@@ -247,7 +247,7 @@
       <attribute name="size" type="string" value="MEDIUM"/>
     </data>
     <data name="pen">
-      <attribute name="color" type="hex" value="ffffffff"/>
+      <attribute name="color" type="hex" value="ffeadfe6"/>
       <attribute name="drawingType" type="string" value="default"/>
       <attribute name="fill" type="int" value="0"/>
       <attribute name="fillAlpha" type="int" value="128"/>
@@ -268,7 +268,7 @@
     <data name="selectRegion"/>
     <data name="showFloatingToolbox"/>
     <data name="text">
-      <attribute name="color" type="hex" value="ff000000"/>
+      <attribute name="color" type="hex" value="ffeadfe6"/>
     </data>
     <data name="verticalSpace"/>
   </data>
